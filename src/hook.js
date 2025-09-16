@@ -1,4 +1,4 @@
-// Customized by: nphoangquan (https://github.com/nphoangquan/pissedoffstaruml)
+// Customized by: nphoangquan (https://github.com/nphoangquan/starumlsource.git)
 const crypto = require("crypto"), originalAjax = $.ajax;
 const fs = require("fs"), path = require("path");
 
@@ -41,10 +41,10 @@ const SK = "DF9B72CC966FBE3A46F99858C5AEE";
 
 const generateLicenseInfo = () => {
     const licenseInfo = {
-        name: "GitHub: nphoangquan/pissedoffstaruml",
+        name: "GitHub: nphoangquan/starumlsource",
         product: "STARUML.V6",
         licenseType: "PRO",
-        quantity: "GitHub: nphoangquan/pissedoffstaruml",
+        quantity: "GitHub: nphoangquan/starumlsource",
         timestamp: `8640000000000000`,
         crackedAuthor: "Author: nphoangquan",
         licenseKey: ""

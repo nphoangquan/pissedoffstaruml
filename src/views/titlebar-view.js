@@ -34,7 +34,7 @@ class TitlebarView {
 
     if (this.licenseManager.getStatus() === false) {
       title += "(EVALUATION MODE)";
-    } else { title += '【GitHub: nphoangquan/pissedoffstaruml】'}
+    } else { title += '【GitHub: nphoangquan/starumlsource】'}
 
     $("title").html(title);
     if (process.platform === "darwin") {

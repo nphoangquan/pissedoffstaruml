@@ -1667,4 +1667,4 @@ app.on("focus", updateMenus);
 app.selections.on("selectionChanged", updateMenus);
 app.repository.on("operationExecuted", updateMenus);
 
-app.commands.register("help:cracked", () => shell.openExternal("https://github.com/nphoangquan/pissedoffstaruml"), "Help: GitHub");
+app.commands.register("help:cracked", () => shell.openExternal("https://github.com/nphoangquan/starumlsource.git"), "Help: GitHub");

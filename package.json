@@ -27,10 +27,10 @@
   "main": "./src/main-process/main.js",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/niklauslee/staruml.git"
+    "url": "git+https://github.com/nphoangquan/starumlsource.git"
   },
   "bugs": {
-    "url": "https://github.com/niklauslee/staruml/issues"
+    "url": "https://github.com/nphoangquan/starumlsource/issues"
   },
   "dependencies": {
     "browser-fs-access": "^0.34.1",
